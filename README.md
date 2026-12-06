@@ -65,6 +65,7 @@ Competitive programming repos.
 - [icpc-hashcode2022](https://github.com/marianocrosetti/icpc-hashcode2022) — Google Hash Code 2022 solutions achieving 3.4M points.
 - [icpc-melichallenge2020](https://github.com/marianocrosetti/icpc-melichallenge2020) — First ML competition adventure at MercadoLibre Challenge 2020.
 - [icpc-notebooks-eldiego-fork](https://github.com/marianocrosetti/icpc-notebooks-eldiego-fork) — Algorithm cheatsheet for ACM-ICPC competitions. *(fork)*
+- [icpc-aapc-web](https://github.com/marianocrosetti/icpc-aapc-web) — Website of the Argentine Competitive Programming Association (aapc.org.ar), migrated from WordPress to Eleventy. [:globe_with_meridians: Try it](https://marianocrosetti.github.io/icpc-aapc-web/)
 
 ### ICPC / TC — Training Camps
 Materials and problems from training camps I delivered in Latin America.
